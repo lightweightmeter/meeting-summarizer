@@ -1,4 +1,4 @@
 fastapi
 uvicorn
-whisper
-torch
+openai-whisper
+python-dotenv
